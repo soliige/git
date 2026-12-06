@@ -1,0 +1,16 @@
+# 系统
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# 编辑器
+.vscode/*
+!.vscode/settings.json
+*.swp
+
+# 构建产物
+build/
+dist/
+*.o
+*.obj
+*.exe
